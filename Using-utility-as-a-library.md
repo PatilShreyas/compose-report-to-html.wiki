@@ -16,6 +16,8 @@ dependencies {
 }
 ```
 
+Refer to the latest release on [GitHub Releases](https://github.com/PatilShreyas/compose-report-to-html/releases) or maven central: [![Install](https://img.shields.io/maven-central/v/dev.shreyaspatil.compose-compiler-report-generator/core?label=Maven%20Central&logo=android&style=flat-square)](https://search.maven.org/search?q=g:dev.shreyaspatil.compose-compiler-report-generator)
+
 ## Usage
 
 ```kt
