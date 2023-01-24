@@ -11,8 +11,8 @@ repositories {
 }
 
 dependencies {
-    implementation("dev.shreyaspatil.compose-compiler-report-generator:core:1.0.0-alpha02")
-    implementation("dev.shreyaspatil.compose-compiler-report-generator:report-generator:1.0.0-alpha02")
+    implementation("dev.shreyaspatil.compose-compiler-report-generator:core:1.0.0-alpha03")
+    implementation("dev.shreyaspatil.compose-compiler-report-generator:report-generator:1.0.0-alpha03")
 }
 ```
 
@@ -28,10 +28,12 @@ val reportSpec = ReportSpec("Your Application Name")
 val htmlGenerator = HtmlReportGenerator(
     reportSpec = reportSpec,
     metricsProvider = ComposeCompilerMetricsProvider(
-        briefStatisticsJsonFilePath = "path/to/stats/json/file",
-        detailedStatisticsJsonFilePath = "path/to/detailed/stats/json/file",
-        composableReportFilePath = "path/to/composable/report/file",
-        classesReportFilePath = "path/to/class/report/file"
+        ComposeCompilerReportFiles(
+            briefStatisticsJsonFiles = listOf(jsonFile1, jsonFile2),
+            detailedStatisticsCsvFiles = listOf(csvFile1, csvFile2),
+            composableReportFiles = listOf(composableTxtFile1, composableTxtFile2),
+            classesReportFiles = listOf(classesTxtFile1, classesTxtFile2)
+        )
     )
 )
 
